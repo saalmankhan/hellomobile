@@ -1,0 +1,6 @@
+export const AUTH_API_END_POINT = "http://localhost:3000/api/auth"
+export const CATEGORY_API_END_POINT = "http://localhost:3000/api/category"
+export const SUPPLIER_API_END_POINT = "http://localhost:3000/api/supplier"
+export const PRODUCT_API_END_POINT = "http://localhost:3000/api/product"
+export const ORDER_API_END_POINT = "http://localhost:3000/api/orders"
+export const DASHBOARD_API_END_POINT = "http://localhost:3000/api/dashboard"
